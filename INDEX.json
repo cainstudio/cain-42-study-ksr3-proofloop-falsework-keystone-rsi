@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "ksr3-proofloop-falsework-keystone-rsi-2026-12-01",
+  "seal": "OMEGA-000001580",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T17:27:50Z",
+  "sealed_merkle_root": "3dc37f822cfcac8ef5ea219ce8115a771110527b473937f1f774f61907478591",
+  "root_matches": true,
+  "study_verdict": "PARTIAL"
+ }
+]
